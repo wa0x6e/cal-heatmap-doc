@@ -10,7 +10,7 @@ const config = {
   tagline:
     'Cal-Heatmap is a javascript charting library to create a time-series calendar heatmap',
   url: 'https://wa0x6e.github.io/',
-  baseUrl: '/',
+  baseUrl: '/cal-heatmap-doc/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
   favicon: 'img/favicon.png',

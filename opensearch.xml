@@ -4,8 +4,8 @@
   <ShortName>Cal-Heatmap</ShortName>
   <Description>Search Cal-Heatmap</Description>
   <InputEncoding>UTF-8</InputEncoding>
-  <Image width="16" height="16" type="image/x-icon">https://wa0x6e.github.io/img/favicon.png</Image>
-  <Url type="text/html" method="get" template="https://wa0x6e.github.io/search?q={searchTerms}"/>
-  <Url type="application/opensearchdescription+xml" rel="self" template="https://wa0x6e.github.io/opensearch.xml" />
-  <moz:SearchForm>https://wa0x6e.github.io/</moz:SearchForm>
+  <Image width="16" height="16" type="image/x-icon">https://wa0x6e.github.io/cal-heatmap-doc/img/favicon.png</Image>
+  <Url type="text/html" method="get" template="https://wa0x6e.github.io/cal-heatmap-doc/search?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://wa0x6e.github.io/cal-heatmap-doc/opensearch.xml" />
+  <moz:SearchForm>https://wa0x6e.github.io/cal-heatmap-doc/</moz:SearchForm>
 </OpenSearchDescription>

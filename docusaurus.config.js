@@ -4,13 +4,15 @@
 const lightCodeTheme = require('prism-react-renderer/themes/github');
 const darkCodeTheme = require('prism-react-renderer/themes/dracula');
 
+const baseUrl = '/cal-heatmap-doc/';
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Cal-Heatmap',
   tagline:
     'Cal-Heatmap is a javascript charting library to create a time-series calendar heatmap',
   url: 'https://wa0x6e.github.io/',
-  baseUrl: '/cal-heatmap-doc/',
+  baseUrl,
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
   favicon: 'img/favicon.png',
@@ -114,11 +116,11 @@ const config = {
             items: [
               {
                 html: 'v3.1.6 <small>(deprecated)</small>',
-                href: 'https://cal-heatmap.com/v3/index.html',
+                href: 'https://wa0x6e.github.io/cal-heatmap-doc/v3/index.html',
               },
               {
                 html: 'v2.2.3 <small>(eol)</small>',
-                href: 'https://cal-heatmap.com/v2/index.html',
+                href: 'https://wa0x6e.github.io/cal-heatmap-doc/v2/index.html',
               },
             ],
           },
@@ -209,13 +211,13 @@ const config = {
   scripts: [
     'https://d3js.org/d3.v7.min.js',
     'https://unpkg.com/@popperjs/core@2',
-    '/js/cal-heatmap.min.js',
-    '/js/Tooltip.min.js',
-    '/js/Legend.min.js',
-    '/js/LegendLite.min.js',
-    '/js/CalendarLabel.min.js',
+    `${baseUrl}js/cal-heatmap.min.js`,
+    `${baseUrl}js/Tooltip.min.js`,
+    `${baseUrl}js/Legend.min.js`,
+    `${baseUrl}js/LegendLite.min.js`,
+    `${baseUrl}js/CalendarLabel.min.js`,
   ],
-  stylesheets: ['/css/cal-heatmap.css'],
+  stylesheets: [`${baseUrl}css/cal-heatmap.css`],
 };
 
 module.exports = config;
